@@ -68,7 +68,6 @@ class _MyHomePageState extends State<MyHomePage> {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: <Widget>[
-              // Imagen agregada
               Image.network(
                 'https://i.imgur.com/BoN9kdC.png',
                 width: 150,
